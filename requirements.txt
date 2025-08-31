@@ -1,0 +1,6 @@
+flask
+neo4j
+networkx
+spacy
+matplotlib
+pyvis
